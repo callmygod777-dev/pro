@@ -1,0 +1,15 @@
+{
+  "name": "inventory-system",
+  "private": true,
+  "workspaces": [
+    "client",
+    "server"
+  ],
+  "scripts": {
+    "dev": "concurrently -k \"npm:dev --workspace client\" \"npm:dev --workspace server\"",
+    "test": "npm --workspace server test"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}
